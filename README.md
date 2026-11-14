@@ -1,9 +1,13 @@
 # Atividade da Aula 3 — SQL
 
-Repositório com o arquivo de uma atividade realizada durante os estudos de banco de dados.
+Repositório para organizar o material de uma atividade acadêmica de banco de dados.
 
-## Arquivo
+## Material
 
-- `db_ex2peg.pdf`: material em PDF da atividade.
+- `db_ex2peg.pdf`: documento da atividade.
 
-Este repositório faz parte das minhas práticas de SQL e PostgreSQL na faculdade.
+## Contexto
+
+O arquivo PDF reúne o material utilizado durante a aula. Consulte o documento para conferir o conteúdo e as orientações da atividade.
+
+Repositório de apoio aos meus estudos de SQL e banco de dados.
